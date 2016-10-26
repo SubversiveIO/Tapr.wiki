@@ -1,0 +1,1 @@
+We can create best practices around workflow, style-guides and other things that are important. 
